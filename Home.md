@@ -66,11 +66,26 @@ Data structure Notes
 # Array 2 Two Dimensional.
 
 Arranging the data as a grid manner.
+
+
 // Declar a 2d Array
 int A[N][M]
 
+
 [N]- Number of Row 
-[M]- Number of column
+[M]- Number of
+[]
+<img width="730" alt="Screenshot 2024-09-16 at 10 24 52 PM" src="https://github.com/user-attachments/assets/34322141-e554-4231-86a5-8aca787a7815">
+ column
+//
+N = mat.length;
+M = mat[0].length
+
+How we represent int arr[N][M];
+arr[3][4]
+<img width="777" alt="Screenshot 2024-09-16 at 10 31 31 PM" src="https://github.com/user-attachments/assets/9681cbd5-43da-493a-a033-7697bbf0f828">
+
+
 
 
 ### Topic 1: Problem 1 Find in rowwise and colwise sorted matrix
