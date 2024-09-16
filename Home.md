@@ -1,5 +1,81 @@
 Data structure Notes
+
 # Array
+
+### Topic 1: Problem 1 Find the max sum out of all possible subarray of the array
+###  Topic 2: Problem 2 Optimized Solution Contribution Technique
+###  Topic 3: Quiz 1 Explanation
+### Topic 4: Quiz 2 Explanation
+### Topic 5: Find sum of all Subarrays sums continued
+### Topic 6: Total number of subarrays of length K
+### Topic 7: Problem 3 Given an array, print start and end indices of subarrays of length K.
+### Topic 8: Problem 4 Given an array, print maximum subarray sum with length K
+### Topic 9: Problem 4 Bruteforce Approach
+### Topic 10: Problem 4 Optimized Approach using Prefix Sum Array
+### Topic 11: Problem 4 Optimized Approach using Sliding Window
+### Topic 12: Observations for solving problems on Subarrays.
+### Topic 13: Motivation for attending 2D Matrices
+### Topic 14: Doubt Resolution
+
+# Array 1
+
+###   Topic 1: Mock Interview Awareness
+###   Topic 2: Problem 1 Find Maximum Subarray Sum
+###   Topic 3: Quiz 1 Explanation
+###   Topic 4: Quiz 2 Explanation
+###   Topic 5: Find Maximum Subarray Sum Brute Force
+###   Topic 6: Find Maximum Subarray Sum using Carry Forward
+###   Topic 7: Find Maximum Subarray Sum using Kadanes Algorithm
+###   Topic 8: Find Maximum Subarray Sum Kadanes Pseudocode
+###   Topic 9: Problem 2 Perform multiple Queries from i to last index
+###   Topic 10: Quiz Explanation
+###   Topic 11: Perform multiple Queries from i to last index Solution Approaches
+###   Topic 12: Problem 3 Perform multiple Queries from index i to j
+###   Topic 13: Quiz Explanation
+###   Topic 14: Perform multiple Queries Observations
+###   Topic 15: Problem 4 Rain Water Trapping
+###   Topic 16: Quiz Explanation
+###   Topic 17: Rain Water Trapping Brute Force Approach
+###   Topic 18: Rain Water Trapping Optimised Approach
+###   Topic 19: Doubt Resolution
+
+
+# Array 2
+
+### Topic 1: Problem 1 Find in rowwise and colwise sorted matrix
+### Topic 2: Find in rowwise and colwise sorted matrix Optimised Approach
+### Topic 3: Find in rowwise and colwise sorted matrix Optimised Approach Continued
+### Topic 4: Find in rowwise and colwise sorted matrix Pseudocode
+### Topic 5: Problem 2 Row with maximum number of 1s
+### Topic 6: Row with maximum number of 1s Optimized Approach
+### Topic 7: Row with maximum number of 1s Pseudocode
+### Topic 8: Problem 3 Print Boundary Elements
+### Topic 9: Print Boundary Elements Approach
+### Topic 10: Problem 4 Spiral Matrix
+### Topic 11: Spiral Matrix Pseudocode
+### Topic 12: What is a submatrices and how can we uniquely identify it
+### Topic 13: Problem 5 Sum of all Submatrices Sum
+### Topic 14: Sum of all Submatrices Sum Approach
+### Topic 15: Sum of all Submatrices Sum Pseudocode
+### Topic 16: Doubt Resolution
+
+# Array 3
+###  Topic 1: Merge Intervals
+###  Topic 2: Quiz Explanation
+###  Topic 3: Quiz Explanation
+###  Topic 4: Problem 1 Merge sorted Overlapping Intervals
+###  Topic 5: Merge sorted Overlapping Intervals Approach
+###  Topic 6: Problem 2 Sorted Set of Non Overlapping Intervals
+###  Topic 7: Quiz Explanation
+###  Topic 8: Sorted Set of Non Overlapping Intervals Pseudocode
+###  Topic 9: Problem 3 Find First Missing Natural Number
+###  Topic 10: Find First Missing Natural Number Solution Approach
+###  Topic 11: Find First Missing Natural Number Optimised Approach
+###  Topic 12: Find First Missing Natural Number For Negative Numbers
+###  Topic 13: Contest Information
+###  Topic 14: Doubt Resolution
+
+
 # Bit Manipulations Basics.
 
 ###       Topic 1: Decimal Number System
