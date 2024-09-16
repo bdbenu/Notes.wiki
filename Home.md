@@ -17,7 +17,7 @@ Data structure Notes
 ### Topic 13: Motivation for attending 2D Matrices
 ### Topic 14: Doubt Resolution
 
-# Array 1
+# Array 1 One Dimensional.
 
 ###   Topic 1: Mock Interview Awareness
 ###   Topic 2: Problem 1 Find Maximum Subarray Sum
