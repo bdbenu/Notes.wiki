@@ -65,6 +65,14 @@ Data structure Notes
 
 # Array 2 Two Dimensional.
 
+Arranging the data as a grid manner.
+// Declar a 2d Array
+int A[N][M]
+
+[N]- Number of Row 
+[M]- Number of column
+
+
 ### Topic 1: Problem 1 Find in rowwise and colwise sorted matrix
 ### Topic 2: Find in rowwise and colwise sorted matrix Optimised Approach
 ### Topic 3: Find in rowwise and colwise sorted matrix Optimised Approach Continued
