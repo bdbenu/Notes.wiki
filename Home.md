@@ -40,7 +40,7 @@ Data structure Notes
 ###   Topic 19: Doubt Resolution
 
 
-# Array 2
+# Array 2 Two Dimensional.
 
 ### Topic 1: Problem 1 Find in rowwise and colwise sorted matrix
 ### Topic 2: Find in rowwise and colwise sorted matrix Optimised Approach
@@ -59,7 +59,8 @@ Data structure Notes
 ### Topic 15: Sum of all Submatrices Sum Pseudocode
 ### Topic 16: Doubt Resolution
 
-# Array 3
+# Array 3 Interview Problems.
+
 ###  Topic 1: Merge Intervals
 ###  Topic 2: Quiz Explanation
 ###  Topic 3: Quiz Explanation
