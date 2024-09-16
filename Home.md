@@ -1,5 +1,27 @@
 Data structure Notes
 # Intermediate DSA: Time Complexity
+###  Topic 1: Agenda for Today!
+###  Topic 2: Basics of Logarithm
+### Topic 3: Quiz 1 Explanation - Solution Explanation
+### Topic 4: Quiz 3 Explanation
+### Topic 5: Quiz 4 Explanation
+### Topic 6: Quiz 5 Explanation
+### Topic 7: Quiz 6 Explanation
+### Topic 8: Quiz 7 Explanation
+### Topic 9: Quiz 8 Explanation
+### Topic 10: Quiz 11 Explanation
+### Topic 11: Comparing Iterations of two algorithms using Graphs
+### Topic 12: Asymptotic Analysis of Algorithms
+### Topic 13: Examples to calculate the Big O from the number of Iterations
+### Topic 14: Why do we neglect Lower Order Terms
+### Topic 15: Why do we neglect Constant Coefficients
+### Topic 16: Issues with Big(O)
+### Topic 17: Time Limit Exceeded Error
+### Topic 18: Online Editors and Why TLE occurs?
+### Topic 19: General Structure to solve a question
+### Topic 20: Importance of Constraints
+### Topic 21: Next Class Content
+### Topic 22: Doubt Resolution
 
 # Array
 
